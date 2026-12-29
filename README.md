@@ -76,7 +76,7 @@ InfoWave-AI/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml         # Syntax check CI workflow
-├── app.py                 # Main Streamlit application
+├── INFOWAVEAI.py                 # Main Streamlit application
 ├── requirements.txt       # Python dependencies
 ├── .env.example           # Environment variable template
 ├── .gitignore             # Git ignore rules
@@ -115,7 +115,7 @@ GROQ_API_KEY=your_groq_api_key_here
 
 ### 4. Run the Application
 ```bash
-streamlit run app.py
+streamlit run INFOWAVEAI.py
 ```
 
 ---
