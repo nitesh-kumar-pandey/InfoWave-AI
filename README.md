@@ -1,4 +1,6 @@
-﻿# ⚡ InfoWave AI — Unified RAG for Documents & Web
+﻿# ⚡ InfoWave AI — Unified RAG for Documents & Web
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://infowave-ai-ig.streamlit.app/)
 
 [![CI](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml)
 
@@ -99,14 +101,20 @@ cd InfoWave-AI
 ### 2. Create a Virtual Environment & Install Dependencies
 ```bash
 python -m venv venv
-# Windows (PowerShell):
+# Windows (PowerShell):
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://infowave-ai-ig.streamlit.app/)
 
 [![CI](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml)
 .\venv\Scripts\Activate.ps1
-# macOS / Linux:
+# macOS / Linux:
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://infowave-ai-ig.streamlit.app/)
 
 [![CI](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml)
-# source venv/bin/activate
+# source venv/bin/activate
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://infowave-ai-ig.streamlit.app/)
 
 [![CI](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/nitesh-kumar-pandey/InfoWave-AI/actions/workflows/ci.yml)
 
