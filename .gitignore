@@ -1,0 +1,23 @@
+﻿# Environment & secrets
+.env
+.env.local
+secret_message.py
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# FAISS cache
+.faiss_cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
